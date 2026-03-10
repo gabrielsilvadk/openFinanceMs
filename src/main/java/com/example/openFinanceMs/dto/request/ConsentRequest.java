@@ -1,10 +1,10 @@
 package com.example.openFinanceMs.dto.request;
 
+import java.time.LocalDate;
 import java.util.List;
 
 public record ConsentRequest(
         String customerId,
-        String expirationDate,
+        LocalDate expirationDate,
         List<String> permissions) {
-
 }
